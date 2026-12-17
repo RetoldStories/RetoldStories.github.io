@@ -16,8 +16,8 @@ The work runs in six phases, one after the other. A first prototype showed that 
 **In progress.** The project moves from one repository into several, each built anew with a fresh history. A repository is created when its work begins, not in advance.
 
 - [x] Lay out the workspace for the new repositories
-- [ ] This website, with the installation, contribution and reporting guides
-- [ ] The organisation's shared files: contributing guide, security policy, issue templates
+- [x] This website, with the installation, contribution and reporting guides
+- [x] The organisation's shared files: contributing guide, security policy, issue templates
 - [ ] Plugins: the plugin that redirects the game to the server and forwards the game's log, written anew, with its first release
 
 ## 2. Tools for the game data
