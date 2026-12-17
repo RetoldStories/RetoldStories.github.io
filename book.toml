@@ -1,0 +1,15 @@
+[book]
+title = "Retold Stories"
+authors = ["Retold Stories contributors"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+site-url = "/"
+default-theme = "navy"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/RetoldStories/RetoldStories.github.io"
+edit-url-template = "https://github.com/RetoldStories/RetoldStories.github.io/edit/main/{path}"

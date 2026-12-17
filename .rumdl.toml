@@ -1,0 +1,36 @@
+# rumdl, the Markdown linter: https://github.com/rvben/rumdl (written for 0.4.1).
+# Check with `rumdl check .`, fix what it can with `rumdl fmt .`.
+
+[global]
+# mdBook renders CommonMark plus GitHub's tables, task lists, strikethrough
+# and footnotes. rumdl has no mdBook flavor; its standard one (which it also
+# uses for "gfm") covers exactly that.
+flavor = "standard"
+# A paragraph is one line; the editor wraps it. Hard-wrapped prose makes
+# every small edit reflow the whole paragraph in the diff.
+disable = ["MD013"]
+
+# The styles the pages already use, fixed so new pages follow them.
+[MD003]
+style = "atx"
+
+[MD004]
+style = "dash"
+
+[MD029]
+style = "ordered"
+
+[MD046]
+style = "fenced"
+
+[MD048]
+style = "backtick"
+
+[MD049]
+style = "asterisk"
+
+[MD050]
+style = "asterisk"
+
+[MD055]
+style = "leading-and-trailing"
