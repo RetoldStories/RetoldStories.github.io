@@ -36,7 +36,6 @@ Each part of the project lives in its own repository on GitHub, with its own iss
 | Server | The server the game talks to | Not published yet |
 | Manager | The program that sets up and runs the server on a PC | Not published yet |
 | Common | Code the Server and the Manager share | Not published yet |
-| [LostStories](https://github.com/RetoldStories/LostStories) | The first prototype and its tools | Being wound down |
 | [RetoldStories.github.io](https://github.com/RetoldStories/RetoldStories.github.io) | This website | Active |
 
 ## License
