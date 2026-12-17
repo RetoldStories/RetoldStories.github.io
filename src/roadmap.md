@@ -16,8 +16,8 @@ The work runs in seven phases, one after the other. A first prototype showed tha
 
 **In progress.** The plugin that redirects the game to the server and forwards the game's log is written anew, in the Plugins repository.
 
-- [ ] Publish the Plugins repository
-- [ ] Test the redirect plugin in the game
+- [x] Publish the Plugins repository
+- [x] Test the redirect plugin in the game
 - [ ] First release
 
 ## 2. Tools for the game data
