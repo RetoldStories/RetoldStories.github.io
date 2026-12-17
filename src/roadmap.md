@@ -1,24 +1,24 @@
 # Roadmap
 
-The work runs in six phases, one after the other. A first prototype showed that the game can run against a replacement server; the phases below build the real thing, each part in its own repository.
+The work runs in seven phases, one after the other. A first prototype showed that the game can run against a replacement server; the phases below build the real thing. Each part gets its own repository, created when its work begins.
 
 | Phase | Status |
 | --- | --- |
-| [1. Repository split](#1-repository-split) | In progress |
+| [1. Redirect plugin](#1-redirect-plugin) | In progress |
 | [2. Tools for the game data](#2-tools-for-the-game-data) | Planned |
 | [3. Server](#3-server) | Planned |
 | [4. Manager](#4-manager) | Planned |
 | [5. Testing with players](#5-testing-with-players) | Planned |
 | [6. First public release](#6-first-public-release) | Planned |
+| [7. Translation plugin](#7-translation-plugin) | Planned |
 
-## 1. Repository split
+## 1. Redirect plugin
 
-**In progress.** The project moves from one repository into several, each built anew with a fresh history. A repository is created when its work begins, not in advance.
+**In progress.** The plugin that redirects the game to the server and forwards the game's log is written anew, in the Plugins repository.
 
-- [x] Lay out the workspace for the new repositories
-- [x] This website, with the installation, contribution and reporting guides
-- [x] The organisation's shared files: contributing guide, security policy, issue templates
-- [ ] Plugins: the plugin that redirects the game to the server and forwards the game's log, written anew, with its first release
+- [ ] Publish the Plugins repository
+- [ ] Test the redirect plugin in the game
+- [ ] First release
 
 ## 2. Tools for the game data
 
@@ -66,10 +66,17 @@ Game data is never published in any repository.
 - [ ] The installation guide, tried by someone on an everyday PC
 - [ ] A start program that launches the game with its plugins and the chosen account
 
+## 7. Translation plugin
+
+**Planned.** A second plugin shows the story in other languages. It comes last, once the game runs on the new server.
+
+- [ ] Load translations for the story and replace the text in the game
+- [ ] Keep the game running untranslated when a translation file is missing or broken
+- [ ] Translations written by people, not by machine
+
 ## Later
 
 - New accounts and the tutorial
 - The guild, the arena and the multi-front battles
 - Chat
 - Times shown correctly on PCs outside Japan
-- Translation: a translation plugin, with translations written by people, not by machine

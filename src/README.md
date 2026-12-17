@@ -16,12 +16,13 @@ This project is **not** affiliated with, endorsed by or connected to the makers 
 
 | Phase | Status |
 | --- | --- |
-| 1. Split the project into separate repositories | In progress |
+| 1. Build the redirect plugin | In progress |
 | 2. Build the tools that prepare the game data | Planned |
 | 3. Build the server | Planned |
 | 4. Build the manager | Planned |
 | 5. Test with players | Planned |
 | 6. First public release | Planned |
+| 7. Build the translation plugin | Planned |
 
 What each phase holds: [Roadmap](roadmap.md).
 
