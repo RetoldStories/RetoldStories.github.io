@@ -16,7 +16,7 @@ This project is **not** affiliated with, endorsed by or connected to the makers 
 
 | Phase | Status |
 | --- | --- |
-| 1. Build the redirect plugin | In progress |
+| 1. Build the redirect plugin | Done |
 | 2. Build the tools that prepare the game data | Planned |
 | 3. Build the server | Planned |
 | 4. Build the manager | Planned |

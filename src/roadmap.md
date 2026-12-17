@@ -4,7 +4,7 @@ The work runs in seven phases, one after the other. A first prototype showed tha
 
 | Phase | Status |
 | --- | --- |
-| [1. Redirect plugin](#1-redirect-plugin) | In progress |
+| [1. Redirect plugin](#1-redirect-plugin) | Done |
 | [2. Tools for the game data](#2-tools-for-the-game-data) | Planned |
 | [3. Server](#3-server) | Planned |
 | [4. Manager](#4-manager) | Planned |
@@ -14,11 +14,11 @@ The work runs in seven phases, one after the other. A first prototype showed tha
 
 ## 1. Redirect plugin
 
-**In progress.** The plugin that redirects the game to the server and forwards the game's log is written anew, in the Plugins repository.
+**Done.** The plugin that redirects the game to the server and forwards the game's log was written anew, in the Plugins repository, and released as version 0.4.0.
 
 - [x] Publish the Plugins repository
 - [x] Test the redirect plugin in the game
-- [ ] First release
+- [x] First release
 
 ## 2. Tools for the game data
 
